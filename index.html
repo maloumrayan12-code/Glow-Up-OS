@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GlowUp OS</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+<div id="app">
+
+
+<header>
+
+<h1>GlowUp OS</h1>
+
+<p id="quote"></p>
+
+</header>
+
+
+
+<main>
+
+
+
+<section id="home" class="page active">
+
+<div class="card">
+
+<h2>⚡ Niveau <span id="level">1</span></h2>
+
+<div class="progress">
+
+<div id="progress"></div>
+
+</div>
+
+<p><span id="xp">0</span> XP</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🔥 Streak</h2>
+
+<p><span id="streak">0</span> jours</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>✅ To-Do du jour</h2>
+
+<div id="tasks"></div>
+
+<button id="addTask">
+Ajouter une tâche
+</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>📈 Progression</h2>
+
+<p>
+Journée :
+<span id="dayProgress">0</span>%
+</p>
+
+</div>
+
+</section>
+
+
+
+
+
+<section id="routine" class="page">
+
+
+<div class="card">
+
+<h2>🌅 Routine matin</h2>
+
+
+<div class="task">
+<input type="checkbox" id="morning1">
+<span>Faire son lit</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="morning2">
+<span>Boire de l'eau</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="morning3">
+<span>Prière / méditation</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="morning4">
+<span>Préparer la journée</span>
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>☀️ Routine journée</h2>
+
+
+<div class="task">
+<input type="checkbox" id="day1">
+<span>Travail scolaire / apprentissage</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="day2">
+<span>Sport ou activité physique</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="day3">
+<span>Manger correctement</span>
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+<h2>🌙 Routine soir</h2>
+
+
+<div class="task">
+<input type="checkbox" id="night1">
+<span>Ranger son espace</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="night2">
+<span>Lire</span>
+</div>
+
+
+<div class="task">
+<input type="checkbox" id="night3">
+<span>Préparer demain</span>
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<section id="sport" class="page">
+
+
+<div class="card">
+
+<h2>💪 Objectif physique</h2>
+
+<p>
+Poids actuel :
+<span id="currentWeight">0</span> kg
+</p>
+
+<p>
+Objectif :
+<span id="goalWeight">0</span> kg
+</p>
+
+<button id="setWeight">
+Modifier mes objectifs
+</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>🏋️ Entraînements</h2>
+
+<div id="workouts"></div>
+
+<button id="addWorkout">
+Ajouter une séance
+</button>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="islam" class="page">
+
+<div class="card">
+
+<h2>🕌 Prières</h2>
+
+<div class="task">
+<input type="checkbox" id="fajr">
+<span>Fajr</span>
+</div>
+
+<div class="task">
+<input type="checkbox" id="dhuhr">
+<span>Dhuhr</span>
+</div>
+
+<div class="task">
+<input type="checkbox" id="asr">
+<span>Asr</span>
+</div>
+
+<div class="task">
+<input type="checkbox" id="maghrib">
+<span>Maghrib</span>
+</div>
+
+<div class="task">
+<input type="checkbox" id="isha">
+<span>Isha</span>
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>📖 Coran</h2>
+
+<p>
+Pages lues :
+<span id="quranPages">0</span>
+</p>
+
+<button id="addQuran">
+Ajouter une lecture
+</button>
+
+</div>
+
+</section>
+
+
+
+
+
+<section id="stats" class="page">
+
+<div class="card">
+
+<h2>📊 Statistiques</h2>
+
+<p>XP : <span id="totalXp">0</span></p>
+
+<p>Niveau : <span id="totalLevel">1</span></p>
+
+<p>Streak : <span id="totalStreak">0</span></p>
+
+<p>Tâches : <span id="completedTasks">0</span></p>
+
+<p>Sport : <span id="totalWorkouts">0</span></p>
+
+<p>Coran : <span id="totalQuran">0</span></p>
+
+</div>
+
+</section>
+
+
+
+
+
+<section id="profile" class="page">
+
+
+<div class="card">
+
+<h2>👤 Profil</h2>
+
+<h3 id="playerName">
+Guerrier
+</h3>
+
+
+<p>
+Rang :
+<span id="rank">
+Débutant
+</span>
+</p>
+
+
+<p>
+Objectif :
+<span id="mainGoal"></span>
+</p>
+
+
+<button id="editProfile">
+Modifier
+</button>
+
+
+</div>
+
+
+<div class="card">
+
+<h2>🏅 Badges</h2>
+
+<div id="badges"></div>
+
+</div>
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+
+<nav>
+
+<button onclick="showPage('home')">🏠</button>
+
+<button onclick="showPage('routine')">📅</button>
+
+<button onclick="showPage('sport')">💪</button>
+
+<button onclick="showPage('islam')">☪</button>
+
+<button onclick="showPage('stats')">📊</button>
+
+<button onclick="showPage('profile')">👤</button>
+
+</nav>
+
+
+
+</div>
+
+<script>
+
+if("serviceWorker" in navigator){
+
+navigator.serviceWorker.register("sw.js");
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
