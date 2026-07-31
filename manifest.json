@@ -1,0 +1,17 @@
+{
+  "name": "GlowUp OS",
+  "short_name": "GlowUp",
+  "start_url": "Index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#8b5cf6",
+  "orientation": "portrait",
+
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
